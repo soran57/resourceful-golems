@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "SXS",
+    "GCG",
+    "SXS"
+  ],
+  "key": {
+    "S": "resourcefulgolems:golem_slag",
+    "X": "#c:dusts/redstone",
+    "G": "#c:gears/copper",
+    "C": "minecraft:clock"
+  },
+  "result": {
+    "id": "resourcefulgolems:speed_upgrade",
+    "count": 1
+  }
+}

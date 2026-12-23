@@ -1,0 +1,28 @@
+{
+  "tier": 2,
+  "color": "#dadce4",
+  "smelting": {
+    "shards": 1,
+    "result": "minecraft:string",
+    "count": 3
+  },
+  "sources": [
+    "minecraft:cobweb",
+    "#minecraft:wool"
+  ],
+  "traits": [],
+  "immune_to": [
+    "fall"
+  ],
+  "forging": [
+    {
+      "parents": [
+        "wood",
+        "slime"
+      ],
+      "catalyst": "minecraft:string",
+      "chance": 0.45,
+      "conditions": ["biome:#minecraft:is_forest"]
+    }
+  ]
+}

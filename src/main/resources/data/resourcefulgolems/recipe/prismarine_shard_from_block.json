@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "resourcefulgolems:prismarine_shard_block"
+  ],
+  "result": {
+    "id": "resourcefulgolems:prismarine_shard",
+    "count": 9
+  }
+}

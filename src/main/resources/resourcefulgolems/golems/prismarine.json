@@ -1,0 +1,39 @@
+{
+  "tier": 2,
+  "color": "#53bca7",
+  "smelting": {
+    "shards": 1,
+    "result": "minecraft:prismarine_shard",
+    "count": 2
+  },
+  "sources": [
+    "minecraft:prismarine",
+    "minecraft:sea_lantern",
+    "fluid:minecraft:water"
+  ],
+  "traits": [],
+  "immune_to": [
+    "drowning"
+  ],
+  "aura": {
+    "effect": "minecraft:water_breathing",
+    "level": 1,
+    "radius": 6,
+    "target": "players"
+  },
+  "block_change": {
+    "from": "minecraft:cobblestone",
+    "to": "minecraft:prismarine"
+  },
+  "forging": [
+    {
+      "parents": [
+        "clay",
+        "lapis"
+      ],
+      "catalyst": "minecraft:prismarine",
+      "chance": 0.35,
+      "conditions": ["near_water"]
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "tier": 4,
+  "color": "#70595c",
+  "smelting": {
+    "shards": 4,
+    "result": "minecraft:netherite_scrap",
+    "count": 1
+  },
+  "sources": [
+    "minecraft:netherite_block",
+    "minecraft:ancient_debris"
+  ],
+  "traits": [
+    "fireproof",
+    "sturdy"
+  ],
+  "block_change": {
+    "from": "minecraft:blackstone",
+    "to": "minecraft:gilded_blackstone",
+    "rare": true
+  },
+  "forging": [
+    {
+      "parents": [
+        "diamond",
+        "blaze"
+      ],
+      "catalyst": "minecraft:netherite_scrap",
+      "chance": 0.12,
+      "conditions": ["nether", "near:minecraft:lava", "near:minecraft:ancient_debris"]
+    }
+  ]
+}

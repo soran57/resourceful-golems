@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "experience": 0.1,
+  "cookingtime": 200,
+  "ingredient": "resourcefulgolems:glowstone_shard",
+  "result": {
+    "id": "minecraft:glowstone_dust",
+    "count": 3
+  }
+}

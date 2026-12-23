@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "GHG",
+    "BSB",
+    "MFM"
+  ],
+  "key": {
+    "G": "#c:gears/copper",
+    "H": "resourcefulgolems:golem_heart",
+    "B": "#c:storage_blocks/copper",
+    "S": "minecraft:smithing_table",
+    "M": "minecraft:smooth_stone",
+    "F": "minecraft:blast_furnace"
+  },
+  "result": {
+    "id": "resourcefulgolems:golem_forge",
+    "count": 1
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " P ",
+    "MHM",
+    "M M"
+  ],
+  "key": {
+    "P": "minecraft:carved_pumpkin",
+    "H": "resourcefulgolems:golem_heart",
+    "M": "minecraft:coal_block"
+  },
+  "result": {
+    "id": "resourcefulgolems:coal_statue",
+    "count": 1
+  }
+}

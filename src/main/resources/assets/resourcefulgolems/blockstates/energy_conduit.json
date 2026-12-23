@@ -1,0 +1,256 @@
+{
+  "multipart": [
+    {
+      "when": {
+        "powered": "true"
+      },
+      "apply": {
+        "model": "resourcefulgolems:block/energy_conduit_core"
+      }
+    },
+    {
+      "when": {
+        "powered": "true",
+        "north": "conduit"
+      },
+      "apply": {
+        "model": "resourcefulgolems:block/energy_conduit_arm"
+      }
+    },
+    {
+      "when": {
+        "powered": "true",
+        "north": "machine"
+      },
+      "apply": {
+        "model": "resourcefulgolems:block/energy_conduit_flange"
+      }
+    },
+    {
+      "when": {
+        "powered": "true",
+        "east": "conduit"
+      },
+      "apply": {
+        "model": "resourcefulgolems:block/energy_conduit_arm",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "powered": "true",
+        "east": "machine"
+      },
+      "apply": {
+        "model": "resourcefulgolems:block/energy_conduit_flange",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "powered": "true",
+        "south": "conduit"
+      },
+      "apply": {
+        "model": "resourcefulgolems:block/energy_conduit_arm",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "powered": "true",
+        "south": "machine"
+      },
+      "apply": {
+        "model": "resourcefulgolems:block/energy_conduit_flange",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "powered": "true",
+        "west": "conduit"
+      },
+      "apply": {
+        "model": "resourcefulgolems:block/energy_conduit_arm",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "powered": "true",
+        "west": "machine"
+      },
+      "apply": {
+        "model": "resourcefulgolems:block/energy_conduit_flange",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "powered": "true",
+        "up": "conduit"
+      },
+      "apply": {
+        "model": "resourcefulgolems:block/energy_conduit_arm",
+        "x": 270
+      }
+    },
+    {
+      "when": {
+        "powered": "true",
+        "up": "machine"
+      },
+      "apply": {
+        "model": "resourcefulgolems:block/energy_conduit_flange",
+        "x": 270
+      }
+    },
+    {
+      "when": {
+        "powered": "true",
+        "down": "conduit"
+      },
+      "apply": {
+        "model": "resourcefulgolems:block/energy_conduit_arm",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "powered": "true",
+        "down": "machine"
+      },
+      "apply": {
+        "model": "resourcefulgolems:block/energy_conduit_flange",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "powered": "false"
+      },
+      "apply": {
+        "model": "resourcefulgolems:block/energy_conduit_core_empty"
+      }
+    },
+    {
+      "when": {
+        "powered": "false",
+        "north": "conduit"
+      },
+      "apply": {
+        "model": "resourcefulgolems:block/energy_conduit_arm_empty"
+      }
+    },
+    {
+      "when": {
+        "powered": "false",
+        "north": "machine"
+      },
+      "apply": {
+        "model": "resourcefulgolems:block/energy_conduit_flange_empty"
+      }
+    },
+    {
+      "when": {
+        "powered": "false",
+        "east": "conduit"
+      },
+      "apply": {
+        "model": "resourcefulgolems:block/energy_conduit_arm_empty",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "powered": "false",
+        "east": "machine"
+      },
+      "apply": {
+        "model": "resourcefulgolems:block/energy_conduit_flange_empty",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "powered": "false",
+        "south": "conduit"
+      },
+      "apply": {
+        "model": "resourcefulgolems:block/energy_conduit_arm_empty",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "powered": "false",
+        "south": "machine"
+      },
+      "apply": {
+        "model": "resourcefulgolems:block/energy_conduit_flange_empty",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "powered": "false",
+        "west": "conduit"
+      },
+      "apply": {
+        "model": "resourcefulgolems:block/energy_conduit_arm_empty",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "powered": "false",
+        "west": "machine"
+      },
+      "apply": {
+        "model": "resourcefulgolems:block/energy_conduit_flange_empty",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "powered": "false",
+        "up": "conduit"
+      },
+      "apply": {
+        "model": "resourcefulgolems:block/energy_conduit_arm_empty",
+        "x": 270
+      }
+    },
+    {
+      "when": {
+        "powered": "false",
+        "up": "machine"
+      },
+      "apply": {
+        "model": "resourcefulgolems:block/energy_conduit_flange_empty",
+        "x": 270
+      }
+    },
+    {
+      "when": {
+        "powered": "false",
+        "down": "conduit"
+      },
+      "apply": {
+        "model": "resourcefulgolems:block/energy_conduit_arm_empty",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "powered": "false",
+        "down": "machine"
+      },
+      "apply": {
+        "model": "resourcefulgolems:block/energy_conduit_flange_empty",
+        "x": 90
+      }
+    }
+  ]
+}

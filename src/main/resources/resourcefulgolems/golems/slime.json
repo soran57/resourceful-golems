@@ -1,0 +1,35 @@
+{
+  "tier": 2,
+  "color": "#7bd748",
+  "smelting": {
+    "shards": 1,
+    "result": "minecraft:slime_ball",
+    "count": 2
+  },
+  "sources": [
+    "minecraft:slime_block",
+    "minecraft:honey_block"
+  ],
+  "traits": [
+    "hop"
+  ],
+  "immune_to": [
+    "fall"
+  ],
+  "additive": "hop",
+  "block_change": {
+    "from": "minecraft:clay",
+    "to": "minecraft:mud"
+  },
+  "forging": [
+    {
+      "parents": [
+        "clay",
+        "copper"
+      ],
+      "catalyst": "minecraft:slime_block",
+      "chance": 0.4,
+      "conditions": ["biome:#c:is_swamp", "full_moon"]
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "tier": 4,
+  "color": "#446d7c",
+  "smelting": {
+    "shards": 4,
+    "result": "minecraft:wither_skeleton_skull",
+    "count": 1
+  },
+  "sources": [
+    "minecraft:soul_sand",
+    "minecraft:soul_soil",
+    "minecraft:nether_bricks"
+  ],
+  "traits": [
+    "fireproof",
+    "glowing"
+  ],
+  "immune_to": [
+    "wither"
+  ],
+  "forging": [
+    {
+      "parents": [
+        "netherite",
+        "breeze"
+      ],
+      "catalyst": "minecraft:wither_skeleton_skull",
+      "chance": 0.1,
+      "conditions": ["nether", "biome:minecraft:soul_sand_valley", "entity:minecraft:wither_skeleton"]
+    }
+  ],
+  "obtain": {"trophy": "minecraft:wither"}
+}

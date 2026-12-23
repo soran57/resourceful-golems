@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "resourcefulgolems:bone_shard_block"
+  ],
+  "result": {
+    "id": "resourcefulgolems:bone_shard",
+    "count": 9
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "###",
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": "resourcefulgolems:xp_shard"
+  },
+  "result": {
+    "id": "resourcefulgolems:xp_shard_block",
+    "count": 1
+  }
+}

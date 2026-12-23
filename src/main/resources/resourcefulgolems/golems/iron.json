@@ -1,0 +1,23 @@
+{
+  "tier": 1,
+  "color": "#acb0b8",
+  "smelting": {
+    "shards": 3,
+    "result": "minecraft:iron_ingot",
+    "count": 1
+  },
+  "sources": [
+    "minecraft:iron_block",
+    "minecraft:raw_iron_block",
+    "#minecraft:iron_ores"
+  ],
+  "traits": [
+    "conductive",
+    "sturdy"
+  ],
+  "block_change": {
+    "from": "minecraft:stone",
+    "to": "minecraft:iron_ore"
+  },
+  "obtain": {"lightning": "minecraft:iron_block", "ruins": true}
+}

@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "CGC",
+    "RFR",
+    "MBM"
+  ],
+  "key": {
+    "C": "#c:ingots/copper",
+    "G": "#c:gears/copper",
+    "R": "#c:dusts/redstone",
+    "F": "minecraft:blast_furnace",
+    "M": "minecraft:smooth_stone",
+    "B": "#c:storage_blocks/copper"
+  },
+  "result": {
+    "id": "resourcefulgolems:golem_generator",
+    "count": 1
+  }
+}

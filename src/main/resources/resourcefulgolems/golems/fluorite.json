@@ -1,0 +1,32 @@
+{
+  "tier": 3,
+  "color": "#8FE3D0",
+  "smelting": {
+    "shards": 3,
+    "result": "#c:gems/fluorite",
+    "count": 1
+  },
+  "sources": [
+    "#c:ores/fluorite",
+    "#c:storage_blocks/fluorite"
+  ],
+  "traits": [
+    "glowing"
+  ],
+  "block_change": {
+    "from": "minecraft:deepslate",
+    "to": "#c:ores/fluorite",
+    "rare": false
+  },
+  "forging": [
+    {
+      "parents": [
+        "quartz",
+        "amethyst"
+      ],
+      "catalyst": "#c:gems/fluorite",
+      "chance": 0.3,
+      "conditions": ["below_zero", "near_water"]
+    }
+  ]
+}

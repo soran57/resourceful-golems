@@ -1,0 +1,61 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "resourcefulgolems:block/energy_conduit_empty",
+    "g": "resourcefulgolems:block/energy_conduit_empty_line"
+  },
+  "elements": [
+    {
+      "from": [
+        5,
+        5,
+        0
+      ],
+      "to": [
+        11,
+        11,
+        5
+      ],
+      "faces": {
+        "west": {
+          "texture": "#g",
+          "uv": [
+            0,
+            0,
+            5,
+            6
+          ]
+        },
+        "east": {
+          "texture": "#g",
+          "uv": [
+            0,
+            0,
+            5,
+            6
+          ]
+        },
+        "up": {
+          "texture": "#g",
+          "uv": [
+            0,
+            0,
+            5,
+            6
+          ],
+          "rotation": 90
+        },
+        "down": {
+          "texture": "#g",
+          "uv": [
+            0,
+            0,
+            5,
+            6
+          ],
+          "rotation": 90
+        }
+      }
+    }
+  ]
+}

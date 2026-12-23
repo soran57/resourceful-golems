@@ -1,0 +1,32 @@
+{
+  "tier": 3,
+  "color": "#8BC63E",
+  "smelting": {
+    "shards": 3,
+    "result": "#c:gems/peridot",
+    "count": 1
+  },
+  "sources": [
+    "#c:ores/peridot",
+    "#c:storage_blocks/peridot"
+  ],
+  "traits": [
+    "lucky"
+  ],
+  "block_change": {
+    "from": "minecraft:deepslate",
+    "to": "#c:ores/peridot",
+    "rare": false
+  },
+  "forging": [
+    {
+      "parents": [
+        "slime",
+        "quartz"
+      ],
+      "catalyst": "#c:gems/peridot",
+      "chance": 0.25,
+      "conditions": ["below_zero", "biome:minecraft:lush_caves"]
+    }
+  ]
+}

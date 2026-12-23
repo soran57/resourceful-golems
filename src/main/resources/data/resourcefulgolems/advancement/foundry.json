@@ -1,0 +1,31 @@
+{
+  "criteria": {
+    "has_item": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "resourcefulgolems:foundry_controller"
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "resourcefulgolems:foundry_controller"
+    },
+    "title": {
+      "translate": "adv.resourcefulgolems.foundry.title"
+    },
+    "description": {
+      "translate": "adv.resourcefulgolems.foundry.desc"
+    }
+  },
+  "requirements": [
+    [
+      "has_item"
+    ]
+  ],
+  "parent": "resourcefulgolems:smelter"
+}

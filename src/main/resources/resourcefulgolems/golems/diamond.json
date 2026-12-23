@@ -1,0 +1,33 @@
+{
+  "tier": 3,
+  "color": "#40dcd6",
+  "smelting": {
+    "shards": 2,
+    "result": "minecraft:diamond",
+    "count": 1
+  },
+  "sources": [
+    "minecraft:diamond_block",
+    "minecraft:diamond_ore",
+    "minecraft:deepslate_diamond_ore"
+  ],
+  "traits": [
+    "sturdy"
+  ],
+  "block_change": {
+    "from": "minecraft:deepslate",
+    "to": "minecraft:deepslate_diamond_ore",
+    "rare": true
+  },
+  "forging": [
+    {
+      "parents": [
+        "lapis",
+        "redstone"
+      ],
+      "catalyst": "minecraft:diamond",
+      "chance": 0.2,
+      "conditions": ["below_zero", "near:minecraft:lava"]
+    }
+  ]
+}

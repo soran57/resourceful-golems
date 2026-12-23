@@ -1,0 +1,34 @@
+{
+  "tier": 3,
+  "color": "#D4E6F2",
+  "smelting": {
+    "shards": 3,
+    "result": "#c:ingots/silver",
+    "count": 1
+  },
+  "sources": [
+    "#c:ores/silver",
+    "#c:storage_blocks/silver",
+    "#c:storage_blocks/raw_silver"
+  ],
+  "traits": [
+    "conductive",
+    "lucky"
+  ],
+  "block_change": {
+    "from": "minecraft:deepslate",
+    "to": "#c:ores/silver",
+    "rare": false
+  },
+  "forging": [
+    {
+      "parents": [
+        "gold",
+        "iron"
+      ],
+      "catalyst": "#c:ingots/silver",
+      "chance": 0.3,
+      "conditions": ["full_moon", "near_water"]
+    }
+  ]
+}

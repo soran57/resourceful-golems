@@ -1,0 +1,33 @@
+{
+  "tier": 2,
+  "color": "#6B6F94",
+  "smelting": {
+    "shards": 3,
+    "result": "#c:ingots/lead",
+    "count": 1
+  },
+  "sources": [
+    "#c:ores/lead",
+    "#c:storage_blocks/lead",
+    "#c:storage_blocks/raw_lead"
+  ],
+  "traits": [
+    "sturdy"
+  ],
+  "block_change": {
+    "from": "minecraft:stone",
+    "to": "#c:ores/lead",
+    "rare": false
+  },
+  "forging": [
+    {
+      "parents": [
+        "iron",
+        "stone"
+      ],
+      "catalyst": "#c:ingots/lead",
+      "chance": 0.4,
+      "conditions": ["rain"]
+    }
+  ]
+}

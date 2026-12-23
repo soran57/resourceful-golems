@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " C ",
+    "CNC",
+    " C "
+  ],
+  "key": {
+    "C": "#c:ingots/copper",
+    "N": "#c:nuggets/iron"
+  },
+  "result": {
+    "id": "resourcefulgolems:copper_gear",
+    "count": 2
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "tier": 3,
+  "color": "#2C55DF",
+  "smelting": {
+    "shards": 3,
+    "result": "#c:gems/sapphire",
+    "count": 1
+  },
+  "sources": [
+    "#c:ores/sapphire",
+    "#c:storage_blocks/sapphire"
+  ],
+  "traits": [
+    "lucky"
+  ],
+  "block_change": {
+    "from": "minecraft:deepslate",
+    "to": "#c:ores/sapphire",
+    "rare": false
+  },
+  "forging": [
+    {
+      "parents": [
+        "lapis",
+        "quartz"
+      ],
+      "catalyst": "#c:gems/sapphire",
+      "chance": 0.25,
+      "conditions": ["below_zero", "near_water"]
+    }
+  ]
+}

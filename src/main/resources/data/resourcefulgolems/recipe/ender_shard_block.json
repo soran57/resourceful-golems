@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "###",
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": "resourcefulgolems:ender_shard"
+  },
+  "result": {
+    "id": "resourcefulgolems:ender_shard_block",
+    "count": 1
+  }
+}

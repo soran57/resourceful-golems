@@ -1,0 +1,31 @@
+{
+  "criteria": {
+    "has_item": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "resourcefulgolems:golem_guild_controller"
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "resourcefulgolems:golem_guild_controller"
+    },
+    "title": {
+      "translate": "adv.resourcefulgolems.guild.title"
+    },
+    "description": {
+      "translate": "adv.resourcefulgolems.guild.desc"
+    }
+  },
+  "requirements": [
+    [
+      "has_item"
+    ]
+  ],
+  "parent": "resourcefulgolems:foundry"
+}

@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "resourcefulgolems:block/shard_vault"
+    },
+    "facing=east": {
+      "model": "resourcefulgolems:block/shard_vault",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "resourcefulgolems:block/shard_vault",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "resourcefulgolems:block/shard_vault",
+      "y": 270
+    }
+  }
+}

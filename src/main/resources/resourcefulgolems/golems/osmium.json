@@ -1,0 +1,33 @@
+{
+  "tier": 3,
+  "color": "#9DBBD6",
+  "smelting": {
+    "shards": 3,
+    "result": "#c:ingots/osmium",
+    "count": 1
+  },
+  "sources": [
+    "#c:ores/osmium",
+    "#c:storage_blocks/osmium",
+    "#c:storage_blocks/raw_osmium"
+  ],
+  "traits": [
+    "sturdy"
+  ],
+  "block_change": {
+    "from": "minecraft:deepslate",
+    "to": "#c:ores/osmium",
+    "rare": false
+  },
+  "forging": [
+    {
+      "parents": [
+        "iron",
+        "lapis"
+      ],
+      "catalyst": "#c:ingots/osmium",
+      "chance": 0.3,
+      "conditions": ["below_zero", "dark"]
+    }
+  ]
+}

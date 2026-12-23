@@ -1,0 +1,31 @@
+{
+  "criteria": {
+    "has_item": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "resourcefulgolems:auto_forge"
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "resourcefulgolems:auto_forge"
+    },
+    "title": {
+      "translate": "adv.resourcefulgolems.auto_forge.title"
+    },
+    "description": {
+      "translate": "adv.resourcefulgolems.auto_forge.desc"
+    }
+  },
+  "requirements": [
+    [
+      "has_item"
+    ]
+  ],
+  "parent": "resourcefulgolems:forge"
+}

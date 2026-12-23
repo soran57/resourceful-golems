@@ -1,0 +1,33 @@
+{
+  "tier": 3,
+  "color": "#EBD94A",
+  "smelting": {
+    "shards": 2,
+    "result": "#c:dusts/sulfur",
+    "count": 1
+  },
+  "sources": [
+    "#c:ores/sulfur",
+    "#c:storage_blocks/sulfur"
+  ],
+  "traits": [
+    "fireproof",
+    "hot"
+  ],
+  "block_change": {
+    "from": "minecraft:netherrack",
+    "to": "#c:ores/sulfur",
+    "rare": false
+  },
+  "forging": [
+    {
+      "parents": [
+        "gunpowder",
+        "coal"
+      ],
+      "catalyst": "#c:dusts/sulfur",
+      "chance": 0.3,
+      "conditions": ["nether", "biome:minecraft:basalt_deltas"]
+    }
+  ]
+}

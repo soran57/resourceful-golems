@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "IGI",
+    "CWC",
+    "SSS"
+  ],
+  "key": {
+    "I": "#c:ingots/iron",
+    "G": "#c:gears/copper",
+    "C": "#c:ingots/copper",
+    "W": "minecraft:water_bucket",
+    "S": "resourcefulgolems:golem_slag"
+  },
+  "result": {
+    "id": "resourcefulgolems:slag_processor",
+    "count": 1
+  }
+}

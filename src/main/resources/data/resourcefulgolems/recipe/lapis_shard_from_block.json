@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "resourcefulgolems:lapis_shard_block"
+  ],
+  "result": {
+    "id": "resourcefulgolems:lapis_shard",
+    "count": 9
+  }
+}

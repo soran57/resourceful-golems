@@ -1,0 +1,32 @@
+{
+  "tier": 3,
+  "color": "#E0263F",
+  "smelting": {
+    "shards": 3,
+    "result": "#c:gems/ruby",
+    "count": 1
+  },
+  "sources": [
+    "#c:ores/ruby",
+    "#c:storage_blocks/ruby"
+  ],
+  "traits": [
+    "lucky"
+  ],
+  "block_change": {
+    "from": "minecraft:deepslate",
+    "to": "#c:ores/ruby",
+    "rare": false
+  },
+  "forging": [
+    {
+      "parents": [
+        "redstone",
+        "quartz"
+      ],
+      "catalyst": "#c:gems/ruby",
+      "chance": 0.25,
+      "conditions": ["below_zero", "near:minecraft:lava"]
+    }
+  ]
+}

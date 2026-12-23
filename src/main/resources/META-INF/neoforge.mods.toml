@@ -1,0 +1,27 @@
+license="${mod_license}"
+
+[[mods]]
+modId="${mod_id}"
+version="${mod_version}"
+displayName="${mod_name}"
+authors="soran57"
+iconFile="resourcefulgolems.png"
+iconBlur=true
+description='''
+Resourceful golems: build or find a golem of a resource, let it gather shards, fuse two kinds into a rarer one,
+and run depots, machines and multiblocks that turn the shards into the resource. New golem types are one JSON file each.
+'''
+
+[[dependencies.${mod_id}]]
+modId="neoforge"
+type="required"
+versionRange="[${neo_version},)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.${mod_id}]]
+modId="minecraft"
+type="required"
+versionRange="${minecraft_version_range}"
+ordering="NONE"
+side="BOTH"

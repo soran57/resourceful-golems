@@ -1,0 +1,34 @@
+{
+  "tier": 4,
+  "color": "#CFE9EE",
+  "smelting": {
+    "shards": 4,
+    "result": "#c:ingots/platinum",
+    "count": 1
+  },
+  "sources": [
+    "#c:ores/platinum",
+    "#c:storage_blocks/platinum",
+    "#c:storage_blocks/raw_platinum"
+  ],
+  "traits": [
+    "conductive",
+    "lucky"
+  ],
+  "block_change": {
+    "from": "minecraft:deepslate",
+    "to": "#c:ores/platinum",
+    "rare": true
+  },
+  "forging": [
+    {
+      "parents": [
+        "diamond",
+        "gold"
+      ],
+      "catalyst": "#c:ingots/platinum",
+      "chance": 0.15,
+      "conditions": ["below_zero", "dark", "near:minecraft:gold_block"]
+    }
+  ]
+}

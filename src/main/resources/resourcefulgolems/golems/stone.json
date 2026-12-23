@@ -1,0 +1,22 @@
+{
+  "tier": 1,
+  "color": "#95979d",
+  "smelting": {
+    "shards": 1,
+    "result": "minecraft:cobblestone",
+    "count": 4
+  },
+  "sources": [
+    "minecraft:stone",
+    "minecraft:cobblestone",
+    "minecraft:deepslate"
+  ],
+  "traits": [
+    "sturdy"
+  ],
+  "block_change": {
+    "from": "minecraft:dirt",
+    "to": "minecraft:cobblestone"
+  },
+  "obtain": {"wild": "caves", "ruins": true}
+}

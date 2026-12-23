@@ -1,0 +1,38 @@
+{
+  "tier": 3,
+  "color": "#5c3698",
+  "smelting": {
+    "shards": 1,
+    "result": "minecraft:obsidian",
+    "count": 1
+  },
+  "sources": [
+    "minecraft:obsidian",
+    "minecraft:crying_obsidian",
+    "fluid:minecraft:lava"
+  ],
+  "traits": [
+    "fireproof",
+    "cools_lava",
+    "sturdy"
+  ],
+  "immune_to": [
+    "explosion"
+  ],
+  "additive": "sturdy",
+  "block_change": {
+    "from": "minecraft:magma_block",
+    "to": "minecraft:obsidian"
+  },
+  "forging": [
+    {
+      "parents": [
+        "coal",
+        "prismarine"
+      ],
+      "catalyst": "minecraft:magma_block",
+      "chance": 0.25,
+      "conditions": ["near:minecraft:lava", "near_water"]
+    }
+  ]
+}

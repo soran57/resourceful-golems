@@ -1,0 +1,31 @@
+{
+  "criteria": {
+    "has_item": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "resourcefulgolems:golem_capsule"
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "resourcefulgolems:golem_capsule"
+    },
+    "title": {
+      "translate": "adv.resourcefulgolems.capsule.title"
+    },
+    "description": {
+      "translate": "adv.resourcefulgolems.capsule.desc"
+    }
+  },
+  "requirements": [
+    [
+      "has_item"
+    ]
+  ],
+  "parent": "resourcefulgolems:depot"
+}

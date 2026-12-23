@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "###",
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": "resourcefulgolems:obsidian_shard"
+  },
+  "result": {
+    "id": "resourcefulgolems:obsidian_shard_block",
+    "count": 1
+  }
+}

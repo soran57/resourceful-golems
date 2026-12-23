@@ -1,0 +1,37 @@
+{
+  "tier": 4,
+  "color": "#E6E9F0",
+  "smelting": {
+    "shards": 4,
+    "result": "#c:ingots/iridium",
+    "count": 1
+  },
+  "sources": [
+    "#c:ores/iridium",
+    "#c:storage_blocks/iridium",
+    "#c:storage_blocks/raw_iridium"
+  ],
+  "traits": [
+    "sturdy",
+    "diligent"
+  ],
+  "immune_to": [
+    "explosion"
+  ],
+  "block_change": {
+    "from": "minecraft:deepslate",
+    "to": "#c:ores/iridium",
+    "rare": true
+  },
+  "forging": [
+    {
+      "parents": [
+        "netherite",
+        "emerald"
+      ],
+      "catalyst": "#c:ingots/iridium",
+      "chance": 0.1,
+      "conditions": ["end", "high_up", "near:minecraft:obsidian"]
+    }
+  ]
+}

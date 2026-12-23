@@ -1,0 +1,42 @@
+{
+  "tier": 3,
+  "color": "#6FBF3A",
+  "smelting": {
+    "shards": 3,
+    "result": "#c:ingots/uranium",
+    "count": 1
+  },
+  "sources": [
+    "#c:ores/uranium",
+    "#c:storage_blocks/uranium",
+    "#c:storage_blocks/raw_uranium"
+  ],
+  "traits": [
+    "glowing"
+  ],
+  "immune_to": [
+    "poison"
+  ],
+  "aura": {
+    "effect": "minecraft:poison",
+    "level": 1,
+    "radius": 5,
+    "target": "monsters"
+  },
+  "block_change": {
+    "from": "minecraft:deepslate",
+    "to": "#c:ores/uranium",
+    "rare": false
+  },
+  "forging": [
+    {
+      "parents": [
+        "glowstone",
+        "iron"
+      ],
+      "catalyst": "#c:ingots/uranium",
+      "chance": 0.25,
+      "conditions": ["below_zero", "dark"]
+    }
+  ]
+}

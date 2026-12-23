@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "CGC",
+    "DBD",
+    "SGS"
+  ],
+  "key": {
+    "C": "resourcefulgolems:foundry_casing",
+    "G": "#c:gears/copper",
+    "D": "#c:gems/diamond",
+    "B": "minecraft:barrel",
+    "S": "resourcefulgolems:slag_bricks"
+  },
+  "result": {
+    "id": "resourcefulgolems:shard_vault",
+    "count": 1
+  }
+}

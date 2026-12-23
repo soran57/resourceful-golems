@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "resourcefulgolems:golem_slag",
+    "resourcefulgolems:resin_shard"
+  ],
+  "result": {
+    "id": "resourcefulgolems:golem_grease",
+    "count": 4
+  },
+  "group": "golem_grease"
+}

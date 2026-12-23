@@ -1,0 +1,64 @@
+{
+  "variants": {
+    "facing=north,occupied=false,full=false": {
+      "model": "resourcefulgolems:block/gold_golem_depot"
+    },
+    "facing=north,occupied=false,full=true": {
+      "model": "resourcefulgolems:block/gold_golem_depot"
+    },
+    "facing=north,occupied=true,full=false": {
+      "model": "resourcefulgolems:block/gold_golem_depot"
+    },
+    "facing=north,occupied=true,full=true": {
+      "model": "resourcefulgolems:block/gold_golem_depot"
+    },
+    "facing=east,occupied=false,full=false": {
+      "model": "resourcefulgolems:block/gold_golem_depot",
+      "y": 90
+    },
+    "facing=east,occupied=false,full=true": {
+      "model": "resourcefulgolems:block/gold_golem_depot",
+      "y": 90
+    },
+    "facing=east,occupied=true,full=false": {
+      "model": "resourcefulgolems:block/gold_golem_depot",
+      "y": 90
+    },
+    "facing=east,occupied=true,full=true": {
+      "model": "resourcefulgolems:block/gold_golem_depot",
+      "y": 90
+    },
+    "facing=south,occupied=false,full=false": {
+      "model": "resourcefulgolems:block/gold_golem_depot",
+      "y": 180
+    },
+    "facing=south,occupied=false,full=true": {
+      "model": "resourcefulgolems:block/gold_golem_depot",
+      "y": 180
+    },
+    "facing=south,occupied=true,full=false": {
+      "model": "resourcefulgolems:block/gold_golem_depot",
+      "y": 180
+    },
+    "facing=south,occupied=true,full=true": {
+      "model": "resourcefulgolems:block/gold_golem_depot",
+      "y": 180
+    },
+    "facing=west,occupied=false,full=false": {
+      "model": "resourcefulgolems:block/gold_golem_depot",
+      "y": 270
+    },
+    "facing=west,occupied=false,full=true": {
+      "model": "resourcefulgolems:block/gold_golem_depot",
+      "y": 270
+    },
+    "facing=west,occupied=true,full=false": {
+      "model": "resourcefulgolems:block/gold_golem_depot",
+      "y": 270
+    },
+    "facing=west,occupied=true,full=true": {
+      "model": "resourcefulgolems:block/gold_golem_depot",
+      "y": 270
+    }
+  }
+}

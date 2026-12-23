@@ -1,0 +1,29 @@
+{
+  "tier": 3,
+  "color": "#ed872b",
+  "smelting": {
+    "shards": 1,
+    "result": "minecraft:resin_clump",
+    "count": 2
+  },
+  "sources": [
+    "minecraft:resin_block",
+    "minecraft:resin_clump",
+    "#minecraft:logs"
+  ],
+  "traits": [
+    "self_repair"
+  ],
+  "additive": "self_repair",
+  "forging": [
+    {
+      "parents": [
+        "wood",
+        "bone"
+      ],
+      "catalyst": "minecraft:resin_clump",
+      "chance": 0.3,
+      "conditions": ["biome:minecraft:pale_garden", "night"]
+    }
+  ]
+}

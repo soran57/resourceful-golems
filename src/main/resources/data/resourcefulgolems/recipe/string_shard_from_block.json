@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "resourcefulgolems:string_shard_block"
+  ],
+  "result": {
+    "id": "resourcefulgolems:string_shard",
+    "count": 9
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "###",
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": "resourcefulgolems:resin_shard"
+  },
+  "result": {
+    "id": "resourcefulgolems:resin_shard_block",
+    "count": 1
+  }
+}

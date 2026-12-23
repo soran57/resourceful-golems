@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "resourcefulgolems:resin_shard_block"
+  ],
+  "result": {
+    "id": "resourcefulgolems:resin_shard",
+    "count": 9
+  }
+}

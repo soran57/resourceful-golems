@@ -1,0 +1,33 @@
+{
+  "tier": 2,
+  "color": "#D8CF9A",
+  "smelting": {
+    "shards": 3,
+    "result": "#c:ingots/nickel",
+    "count": 1
+  },
+  "sources": [
+    "#c:ores/nickel",
+    "#c:storage_blocks/nickel",
+    "#c:storage_blocks/raw_nickel"
+  ],
+  "traits": [
+    "conductive"
+  ],
+  "block_change": {
+    "from": "minecraft:stone",
+    "to": "#c:ores/nickel",
+    "rare": false
+  },
+  "forging": [
+    {
+      "parents": [
+        "iron",
+        "copper"
+      ],
+      "catalyst": "#c:ingots/nickel",
+      "chance": 0.4,
+      "conditions": ["dark"]
+    }
+  ]
+}

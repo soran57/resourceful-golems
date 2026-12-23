@@ -1,0 +1,31 @@
+{
+  "criteria": {
+    "has_item": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "resourcefulgolems:golem_forge"
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "resourcefulgolems:golem_forge"
+    },
+    "title": {
+      "translate": "adv.resourcefulgolems.forge.title"
+    },
+    "description": {
+      "translate": "adv.resourcefulgolems.forge.desc"
+    }
+  },
+  "requirements": [
+    [
+      "has_item"
+    ]
+  ],
+  "parent": "resourcefulgolems:depot"
+}

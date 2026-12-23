@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "resourcefulgolems:shulker_shard_block"
+  ],
+  "result": {
+    "id": "resourcefulgolems:shulker_shard",
+    "count": 9
+  }
+}

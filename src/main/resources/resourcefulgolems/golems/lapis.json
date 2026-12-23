@@ -1,0 +1,33 @@
+{
+  "tier": 2,
+  "color": "#376dea",
+  "smelting": {
+    "shards": 1,
+    "result": "minecraft:lapis_lazuli",
+    "count": 3
+  },
+  "sources": [
+    "minecraft:lapis_block",
+    "minecraft:lapis_ore",
+    "minecraft:deepslate_lapis_ore"
+  ],
+  "traits": [
+    "lucky"
+  ],
+  "additive": "lucky",
+  "block_change": {
+    "from": "minecraft:deepslate",
+    "to": "minecraft:deepslate_lapis_ore"
+  },
+  "forging": [
+    {
+      "parents": [
+        "redstone",
+        "gold"
+      ],
+      "catalyst": "minecraft:lapis_block",
+      "chance": 0.35,
+      "conditions": ["near_water"]
+    }
+  ]
+}

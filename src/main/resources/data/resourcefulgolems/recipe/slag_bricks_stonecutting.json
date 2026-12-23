@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "resourcefulgolems:golem_slag",
+  "result": {
+    "id": "resourcefulgolems:slag_bricks"
+  }
+}

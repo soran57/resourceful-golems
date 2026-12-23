@@ -1,0 +1,22 @@
+{
+  "tier": 1,
+  "color": "#4e5058",
+  "smelting": {
+    "shards": 1,
+    "result": "minecraft:coal",
+    "count": 1
+  },
+  "sources": [
+    "minecraft:coal_block",
+    "minecraft:coal_ore",
+    "minecraft:deepslate_coal_ore"
+  ],
+  "traits": [
+    "diligent"
+  ],
+  "block_change": {
+    "from": "minecraft:stone",
+    "to": "minecraft:coal_ore"
+  },
+  "obtain": {"soak": "minecraft:coal_block", "ruins": true}
+}

@@ -1,0 +1,33 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "frame": "resourcefulgolems:block/casing_frame",
+    "particle": "resourcefulgolems:block/casing_frame"
+  },
+  "elements": [
+    {
+      "from": [
+        14,
+        0,
+        -0.01
+      ],
+      "to": [
+        16,
+        2,
+        -0.01
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            14,
+            2,
+            16
+          ],
+          "texture": "#frame",
+          "cullface": "north"
+        }
+      }
+    }
+  ]
+}

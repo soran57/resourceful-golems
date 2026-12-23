@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "resourcefulgolems:netherite_shard_block"
+  ],
+  "result": {
+    "id": "resourcefulgolems:netherite_shard",
+    "count": 9
+  }
+}

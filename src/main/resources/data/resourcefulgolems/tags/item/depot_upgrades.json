@@ -1,0 +1,10 @@
+{
+  "values": [
+    "resourcefulgolems:speed_upgrade",
+    "resourcefulgolems:yield_upgrade",
+    "resourcefulgolems:capacity_upgrade",
+    "resourcefulgolems:coolant_upgrade",
+    "resourcefulgolems:efficiency_upgrade",
+    "resourcefulgolems:lubricator_upgrade"
+  ]
+}

@@ -1,0 +1,129 @@
+plugins {
+    id 'java-library'
+    id 'net.neoforged.moddev' version '2.0.151'
+}
+
+version = "${mod_version}+${minecraft_version}"
+group = mod_group_id
+
+base {
+    archivesName = mod_id
+}
+
+java.toolchain.languageVersion = JavaLanguageVersion.of(java_version as int)
+
+repositories {
+    maven {
+        name = 'BlameJared'
+        url = 'https://maven.blamejared.com/'
+        content {
+            includeGroup 'mezz.jei'
+            includeGroup 'net.mezzdev.config'
+        }
+    }
+    exclusiveContent {
+        forRepository {
+            maven {
+                name = 'Modrinth'
+                url = 'https://api.modrinth.com/maven'
+            }
+        }
+        filter {
+            includeGroup 'maven.modrinth'
+        }
+    }
+}
+
+neoForge {
+    version = project.neo_version
+    accessTransformers.files.setFrom(rootProject.file('src/main/resources/META-INF/accesstransformer.cfg'))
+
+    runs {
+        client {
+            client()
+        }
+
+        server {
+            server()
+            programArgument '--nogui'
+        }
+
+        configureEach {
+            if (minecraft_version == '26.3') gameDirectory = rootProject.file('run')
+            logLevel = org.slf4j.event.Level.INFO
+        }
+    }
+
+    mods {
+        "${mod_id}" {
+            sourceSet(sourceSets.main)
+        }
+    }
+}
+
+['runClient', 'runServer'].each { task ->
+    if (gradle.startParameter.taskNames.contains(task)) {
+        def active = stonecutter.current.active
+        tasks.matching { it.name == task }.configureEach { onlyIf { active } }
+    }
+}
+
+configurations {
+    runtimeClasspath.extendsFrom localRuntime
+}
+
+dependencies {
+    compileOnly "mezz.jei:jei-${jei_artifact}-common-api:${jei_version}"
+    compileOnly "mezz.jei:jei-${jei_artifact}-neoforge-api:${jei_version}"
+    localRuntime "mezz.jei:jei-${jei_artifact}-neoforge:${jei_version}"
+
+    compileOnly "maven.modrinth:jade:${jade_version}"
+    localRuntime "maven.modrinth:jade:${jade_version}"
+}
+
+tasks.named('processResources', ProcessResources) {
+    var replaceProperties = [
+            minecraft_version_range: minecraft_version_range,
+            neo_version            : neo_version,
+            mod_id                 : mod_id,
+            mod_name               : mod_name,
+            mod_license            : mod_license,
+            mod_version            : version.toString(),
+    ]
+    inputs.properties replaceProperties
+    filesMatching('META-INF/neoforge.mods.toml') { expand replaceProperties }
+}
+neoForge.ideSyncTask tasks.named('processResources')
+
+tasks.named('jar', Jar) {
+    from([rootProject.file('LICENSE'), rootProject.file('THIRD_PARTY_NOTICES.md')]) {
+        into 'META-INF'
+    }
+}
+
+if (minecraft_version != '26.3') {
+    tasks.named('processResources') {
+        filesMatching('data/*/advancement/recipes/*.json') {
+            filter { line -> line.replace('"recipes": "', '"recipe": "') }
+        }
+        doLast {
+            def renamed = { Map part, String key -> [(key): part.type] + part.findAll { it.key != 'type' } }
+            fileTree(destinationDir).matching { include 'data/*/loot_table/**/*.json' }.each { file ->
+                def table = new groovy.json.JsonSlurper().parse(file)
+                table.pools.each { pool ->
+                    if (pool.containsKey('condition')) pool.conditions = [renamed(pool.remove('condition'), 'condition')]
+                    pool.entries.each { entry ->
+                        if (entry.containsKey('modifier')) entry.functions = [renamed(entry.remove('modifier'), 'function')]
+                    }
+                }
+                file.text = groovy.json.JsonOutput.toJson(table)
+            }
+        }
+    }
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+    options.compilerArgs += ['-Xmaxerrs', '5000']
+}
+

@@ -1,0 +1,39 @@
+{
+  "tier": 3,
+  "color": "#a2c2ed",
+  "smelting": {
+    "shards": 2,
+    "result": "minecraft:breeze_rod",
+    "count": 1
+  },
+  "sources": [
+    "minecraft:copper_grate",
+    "minecraft:tuff_bricks",
+    "minecraft:chiseled_tuff_bricks",
+    "minecraft:exposed_copper_grate",
+    "minecraft:weathered_copper_grate",
+    "minecraft:oxidized_copper_grate",
+    "minecraft:waxed_copper_grate",
+    "minecraft:waxed_exposed_copper_grate",
+    "minecraft:waxed_weathered_copper_grate",
+    "minecraft:waxed_oxidized_copper_grate"
+  ],
+  "traits": [
+    "swift"
+  ],
+  "immune_to": [
+    "fall"
+  ],
+  "additive": "swift",
+  "forging": [
+    {
+      "parents": [
+        "copper",
+        "quartz"
+      ],
+      "catalyst": "minecraft:breeze_rod",
+      "chance": 0.25,
+      "conditions": ["high_up", "rain"]
+    }
+  ]
+}

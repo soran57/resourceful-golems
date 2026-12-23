@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " C ",
+    "S S",
+    "SSS"
+  ],
+  "key": {
+    "C": "#c:ingots/copper",
+    "S": "#c:rods/wooden"
+  },
+  "result": {
+    "id": "resourcefulgolems:golem_capsule",
+    "count": 1
+  }
+}

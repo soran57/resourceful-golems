@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "GHG",
+    "YFY",
+    "SRS"
+  ],
+  "key": {
+    "G": "#c:gears/copper",
+    "H": "resourcefulgolems:golem_heart",
+    "Y": "#c:ingots/gold",
+    "F": "resourcefulgolems:golem_forge",
+    "S": "resourcefulgolems:slag_bricks",
+    "R": "#c:storage_blocks/redstone"
+  },
+  "result": {
+    "id": "resourcefulgolems:auto_forge",
+    "count": 1
+  }
+}

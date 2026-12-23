@@ -1,0 +1,22 @@
+{
+  "tier": 1,
+  "color": "#e2cf98",
+  "smelting": {
+    "shards": 1,
+    "result": "minecraft:sand",
+    "count": 4
+  },
+  "sources": [
+    "minecraft:sand",
+    "minecraft:red_sand",
+    "minecraft:sandstone"
+  ],
+  "traits": [
+    "diligent"
+  ],
+  "block_change": {
+    "from": "minecraft:gravel",
+    "to": "minecraft:sand"
+  },
+  "obtain": {"soak": "minecraft:sand", "wild": "#c:is_desert", "ruins": true}
+}

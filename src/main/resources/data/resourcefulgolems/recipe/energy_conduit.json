@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "CCC",
+    "RRR",
+    "CCC"
+  ],
+  "key": {
+    "C": "#c:ingots/copper",
+    "R": "#c:dusts/redstone"
+  },
+  "result": {
+    "id": "resourcefulgolems:energy_conduit",
+    "count": 8
+  }
+}

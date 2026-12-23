@@ -1,0 +1,35 @@
+{
+  "tier": 4,
+  "color": "#1a7c8e",
+  "smelting": {
+    "shards": 3,
+    "result": "minecraft:echo_shard",
+    "count": 1
+  },
+  "sources": [
+    "minecraft:sculk",
+    "minecraft:sculk_catalyst",
+    "minecraft:sculk_shrieker"
+  ],
+  "traits": [
+    "echo",
+    "glowing"
+  ],
+  "block_change": {
+    "from": "minecraft:stone",
+    "to": "minecraft:sculk"
+  },
+  "forging": [
+    {"parents": ["resin", "amethyst"], "catalyst": "minecraft:echo_shard", "chance": 0.15, "conditions": ["biome:minecraft:deep_dark", "dark", "below_zero"]},
+    {
+      "parents": [
+        "obsidian",
+        "amethyst"
+      ],
+      "catalyst": "minecraft:echo_shard",
+      "chance": 0.15,
+      "conditions": ["biome:minecraft:deep_dark", "dark", "shrieking"]
+    }
+  ],
+  "obtain": {"trophy": "minecraft:warden"}
+}

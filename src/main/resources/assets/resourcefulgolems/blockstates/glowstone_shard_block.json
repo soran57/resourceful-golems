@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "resourcefulgolems:block/glowstone_shard_block"
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "tier": 2,
+  "color": "#f4c218",
+  "smelting": {
+    "shards": 3,
+    "result": "minecraft:gold_ingot",
+    "count": 1
+  },
+  "sources": [
+    "minecraft:gold_block",
+    "minecraft:raw_gold_block",
+    "#minecraft:gold_ores"
+  ],
+  "traits": [
+    "conductive",
+    "lucky"
+  ],
+  "block_change": {
+    "from": "minecraft:stone",
+    "to": "minecraft:gold_ore"
+  },
+  "forging": [
+    {
+      "parents": [
+        "iron",
+        "coal"
+      ],
+      "catalyst": "minecraft:gold_ingot",
+      "chance": 0.5,
+      "conditions": ["near:minecraft:lava"]
+    }
+  ]
+}

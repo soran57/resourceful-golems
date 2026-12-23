@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "###",
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": "resourcefulgolems:gold_shard"
+  },
+  "result": {
+    "id": "resourcefulgolems:gold_shard_block",
+    "count": 1
+  }
+}

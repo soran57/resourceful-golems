@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "resourcefulgolems:wither_shard_block"
+  ],
+  "result": {
+    "id": "resourcefulgolems:wither_shard",
+    "count": 9
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "tier": 2,
+  "color": "#6e7279",
+  "smelting": {
+    "shards": 1,
+    "result": "minecraft:gunpowder",
+    "count": 2
+  },
+  "sources": [
+    "minecraft:tnt",
+    "minecraft:gravel",
+    "minecraft:coal_block"
+  ],
+  "traits": [],
+  "immune_to": [
+    "explosion"
+  ],
+  "forging": [
+    {
+      "parents": [
+        "coal",
+        "sand"
+      ],
+      "catalyst": "minecraft:gunpowder",
+      "chance": 0.4,
+      "conditions": ["near:minecraft:campfire"]
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "CGC",
+    "RFR",
+    "CHC"
+  ],
+  "key": {
+    "C": "resourcefulgolems:foundry_casing",
+    "G": "#c:gears/copper",
+    "R": "#c:storage_blocks/redstone",
+    "F": "resourcefulgolems:golem_smelter",
+    "H": "resourcefulgolems:golem_heart"
+  },
+  "result": {
+    "id": "resourcefulgolems:foundry_controller",
+    "count": 1
+  }
+}

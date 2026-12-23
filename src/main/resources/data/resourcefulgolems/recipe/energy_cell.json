@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "CGC",
+    "RDR",
+    "CBC"
+  ],
+  "key": {
+    "C": "#c:ingots/copper",
+    "G": "#c:gears/copper",
+    "R": "#c:storage_blocks/redstone",
+    "D": "#c:gems/diamond",
+    "B": "#c:storage_blocks/copper"
+  },
+  "result": {
+    "id": "resourcefulgolems:energy_cell",
+    "count": 1
+  }
+}

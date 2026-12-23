@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "###",
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": "resourcefulgolems:iron_shard"
+  },
+  "result": {
+    "id": "resourcefulgolems:iron_shard_block",
+    "count": 1
+  }
+}

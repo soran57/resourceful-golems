@@ -1,0 +1,35 @@
+{
+  "tier": 2,
+  "color": "#e72719",
+  "smelting": {
+    "shards": 1,
+    "result": "minecraft:redstone",
+    "count": 3
+  },
+  "sources": [
+    "minecraft:redstone_block",
+    "minecraft:redstone_ore",
+    "minecraft:deepslate_redstone_ore"
+  ],
+  "traits": [
+    "conductive",
+    "spark",
+    "glowing"
+  ],
+  "additive": "diligent",
+  "block_change": {
+    "from": "minecraft:deepslate",
+    "to": "minecraft:deepslate_redstone_ore"
+  },
+  "forging": [
+    {
+      "parents": [
+        "iron",
+        "gold"
+      ],
+      "catalyst": "minecraft:redstone_block",
+      "chance": 0.4,
+      "conditions": ["below_zero"]
+    }
+  ]
+}

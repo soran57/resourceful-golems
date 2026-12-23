@@ -1,0 +1,33 @@
+{
+  "tier": 4,
+  "color": "#ab73b8",
+  "smelting": {
+    "shards": 2,
+    "result": "minecraft:shulker_shell",
+    "count": 1
+  },
+  "sources": [
+    "minecraft:purpur_block",
+    "minecraft:end_rod",
+    "minecraft:purpur_pillar"
+  ],
+  "traits": [
+    "blink"
+  ],
+  "block_change": {
+    "from": "minecraft:end_stone",
+    "to": "minecraft:purpur_block"
+  },
+  "forging": [
+    {"parents": ["string", "ender"], "catalyst": "minecraft:popped_chorus_fruit", "chance": 0.15, "conditions": ["end", "high_up", "near:minecraft:end_rod"]},
+    {
+      "parents": [
+        "ender",
+        "emerald"
+      ],
+      "catalyst": "minecraft:popped_chorus_fruit",
+      "chance": 0.15,
+      "conditions": ["end", "near:minecraft:purpur_block", "high_up"]
+    }
+  ]
+}

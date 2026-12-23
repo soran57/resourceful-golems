@@ -1,0 +1,32 @@
+{
+  "tier": 2,
+  "color": "#E8E4DA",
+  "smelting": {
+    "shards": 2,
+    "result": "#c:dusts/saltpeter",
+    "count": 1
+  },
+  "sources": [
+    "#c:ores/saltpeter",
+    "#c:storage_blocks/saltpeter"
+  ],
+  "traits": [
+    "diligent"
+  ],
+  "block_change": {
+    "from": "minecraft:stone",
+    "to": "#c:ores/saltpeter",
+    "rare": false
+  },
+  "forging": [
+    {
+      "parents": [
+        "bone",
+        "sand"
+      ],
+      "catalyst": "#c:dusts/saltpeter",
+      "chance": 0.4,
+      "conditions": ["biome:#c:is_desert"]
+    }
+  ]
+}

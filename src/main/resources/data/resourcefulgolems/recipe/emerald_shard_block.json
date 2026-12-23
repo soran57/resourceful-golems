@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "###",
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": "resourcefulgolems:emerald_shard"
+  },
+  "result": {
+    "id": "resourcefulgolems:emerald_shard_block",
+    "count": 1
+  }
+}

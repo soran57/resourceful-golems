@@ -1,0 +1,28 @@
+{
+  "model": {
+    "type": "minecraft:condition",
+    "property": "minecraft:has_component",
+    "component": "minecraft:entity_data",
+    "on_true": {
+      "type": "minecraft:model",
+      "model": "resourcefulgolems:item/golem_capsule_full",
+      "tints": [
+        {
+          "type": "minecraft:constant",
+          "value": -1
+        },
+        {
+          "type": "resourcefulgolems:golem_color"
+        },
+        {
+          "type": "minecraft:constant",
+          "value": -1
+        }
+      ]
+    },
+    "on_false": {
+      "type": "minecraft:model",
+      "model": "resourcefulgolems:item/golem_capsule"
+    }
+  }
+}

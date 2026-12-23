@@ -1,0 +1,133 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "resourcefulgolems:block/energy_conduit",
+    "c": "resourcefulgolems:block/energy_conduit",
+    "g": "resourcefulgolems:block/energy_conduit_glow"
+  },
+  "elements": [
+    {
+      "from": [
+        4,
+        4,
+        0
+      ],
+      "to": [
+        12,
+        12,
+        2
+      ],
+      "faces": {
+        "north": {
+          "texture": "#c",
+          "uv": [
+            0,
+            8,
+            8,
+            16
+          ]
+        },
+        "south": {
+          "texture": "#c",
+          "uv": [
+            0,
+            8,
+            8,
+            16
+          ]
+        },
+        "west": {
+          "texture": "#c",
+          "uv": [
+            9,
+            8,
+            11,
+            16
+          ]
+        },
+        "east": {
+          "texture": "#c",
+          "uv": [
+            9,
+            8,
+            11,
+            16
+          ]
+        },
+        "up": {
+          "texture": "#c",
+          "uv": [
+            9,
+            8,
+            11,
+            16
+          ],
+          "rotation": 90
+        },
+        "down": {
+          "texture": "#c",
+          "uv": [
+            9,
+            8,
+            11,
+            16
+          ],
+          "rotation": 90
+        }
+      }
+    },
+    {
+      "from": [
+        5,
+        5,
+        2
+      ],
+      "to": [
+        11,
+        11,
+        5
+      ],
+      "light_emission": 7,
+      "faces": {
+        "west": {
+          "texture": "#g",
+          "uv": [
+            1,
+            0,
+            4,
+            6
+          ]
+        },
+        "east": {
+          "texture": "#g",
+          "uv": [
+            1,
+            0,
+            4,
+            6
+          ]
+        },
+        "up": {
+          "texture": "#g",
+          "uv": [
+            1,
+            0,
+            4,
+            6
+          ],
+          "rotation": 90
+        },
+        "down": {
+          "texture": "#g",
+          "uv": [
+            1,
+            0,
+            4,
+            6
+          ],
+          "rotation": 90
+        }
+      }
+    }
+  ]
+}

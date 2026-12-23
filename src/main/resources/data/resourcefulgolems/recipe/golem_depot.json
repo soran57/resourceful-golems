@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "CGC",
+    "C#C",
+    "BBB"
+  ],
+  "key": {
+    "C": "#c:ingots/copper",
+    "G": "#c:gears/copper",
+    "#": "minecraft:chest",
+    "B": "#c:storage_blocks/copper"
+  },
+  "result": {
+    "id": "resourcefulgolems:golem_depot",
+    "count": 1
+  }
+}

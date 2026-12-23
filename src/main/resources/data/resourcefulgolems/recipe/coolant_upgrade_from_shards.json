@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "SXS",
+    "GCG",
+    "SXS"
+  ],
+  "key": {
+    "S": "resourcefulgolems:golem_slag",
+    "X": "resourcefulgolems:prismarine_shard",
+    "G": "#c:gears/copper",
+    "C": "minecraft:water_bucket"
+  },
+  "result": {
+    "id": "resourcefulgolems:coolant_upgrade",
+    "count": 1
+  }
+}

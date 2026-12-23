@@ -1,0 +1,33 @@
+{
+  "tier": 3,
+  "color": "#2cd360",
+  "smelting": {
+    "shards": 2,
+    "result": "minecraft:emerald",
+    "count": 1
+  },
+  "sources": [
+    "minecraft:emerald_block",
+    "minecraft:emerald_ore",
+    "minecraft:deepslate_emerald_ore"
+  ],
+  "traits": [
+    "lucky"
+  ],
+  "block_change": {
+    "from": "minecraft:stone",
+    "to": "minecraft:emerald_ore",
+    "rare": true
+  },
+  "forging": [
+    {
+      "parents": [
+        "diamond",
+        "gold"
+      ],
+      "catalyst": "minecraft:emerald_block",
+      "chance": 0.2,
+      "conditions": ["near:minecraft:bell", "entity:minecraft:villager"]
+    }
+  ]
+}

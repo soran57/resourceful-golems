@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "###",
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": "resourcefulgolems:prismarine_shard"
+  },
+  "result": {
+    "id": "resourcefulgolems:prismarine_shard_block",
+    "count": 1
+  }
+}

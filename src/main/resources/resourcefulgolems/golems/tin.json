@@ -1,0 +1,33 @@
+{
+  "tier": 2,
+  "color": "#C9D6DE",
+  "smelting": {
+    "shards": 3,
+    "result": "#c:ingots/tin",
+    "count": 1
+  },
+  "sources": [
+    "#c:ores/tin",
+    "#c:storage_blocks/tin",
+    "#c:storage_blocks/raw_tin"
+  ],
+  "traits": [
+    "diligent"
+  ],
+  "block_change": {
+    "from": "minecraft:stone",
+    "to": "#c:ores/tin",
+    "rare": false
+  },
+  "forging": [
+    {
+      "parents": [
+        "iron",
+        "clay"
+      ],
+      "catalyst": "#c:ingots/tin",
+      "chance": 0.4,
+      "conditions": ["near_water"]
+    }
+  ]
+}

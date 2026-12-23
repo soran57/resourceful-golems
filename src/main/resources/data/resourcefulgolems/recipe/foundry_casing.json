@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "SBS",
+    "BGB",
+    "SBS"
+  ],
+  "key": {
+    "S": "resourcefulgolems:golem_slag",
+    "B": "minecraft:bricks",
+    "G": "#c:gears/copper"
+  },
+  "result": {
+    "id": "resourcefulgolems:foundry_casing",
+    "count": 4
+  }
+}

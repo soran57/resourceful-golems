@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "###",
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": "resourcefulgolems:diamond_shard"
+  },
+  "result": {
+    "id": "resourcefulgolems:diamond_shard_block",
+    "count": 1
+  }
+}

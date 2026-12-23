@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "###",
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": "resourcefulgolems:blaze_shard"
+  },
+  "result": {
+    "id": "resourcefulgolems:blaze_shard_block",
+    "count": 1
+  }
+}

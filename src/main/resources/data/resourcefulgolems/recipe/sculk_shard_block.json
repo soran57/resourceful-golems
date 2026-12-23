@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "###",
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": "resourcefulgolems:sculk_shard"
+  },
+  "result": {
+    "id": "resourcefulgolems:sculk_shard_block",
+    "count": 1
+  }
+}

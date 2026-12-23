@@ -1,0 +1,13 @@
+{
+  "key": {"T": "minecraft:tuff_bricks", "H": "minecraft:polished_tuff", "C": "resourcefulgolems:foundry_casing", "G": "resourcefulgolems:golem_depot", "@": "resourcefulgolems:golem_guild_controller"},
+  "center": [2, 1, 2],
+  "smoke": [2.5, 6.4, 2.5],
+  "layers": [
+    ["HHHHH", "HHHHH", "HHHHH", "HHHHH", "HH@HH"],
+    ["T.T.T", ".....", "T.G.T", ".....", "T...T"],
+    ["T.T.T", ".....", "T...T", ".....", "T...T"],
+    ["CCCCC", "CCCCC", "CCCCC", "CCCCC", "CCCCC"],
+    [".....", ".CCC.", ".CCC.", ".CCC.", "....."],
+    [".....", ".....", "..C..", ".....", "....."]
+  ]
+}

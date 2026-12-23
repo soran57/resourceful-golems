@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "XHX",
+    "XDX",
+    "XXX"
+  ],
+  "key": {
+    "X": "#c:gems/diamond",
+    "H": "resourcefulgolems:golem_heart",
+    "D": "resourcefulgolems:gold_golem_depot"
+  },
+  "result": {
+    "id": "resourcefulgolems:diamond_golem_depot",
+    "count": 1
+  }
+}

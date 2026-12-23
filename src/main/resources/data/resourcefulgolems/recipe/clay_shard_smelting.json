@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "experience": 0.1,
+  "cookingtime": 200,
+  "ingredient": "resourcefulgolems:clay_shard",
+  "result": {
+    "id": "minecraft:clay_ball",
+    "count": 4
+  }
+}

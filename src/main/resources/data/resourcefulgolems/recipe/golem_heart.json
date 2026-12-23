@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " G ",
+    "RCR",
+    " G "
+  ],
+  "key": {
+    "G": "#c:gears/copper",
+    "R": "#c:dusts/redstone",
+    "C": "#c:storage_blocks/copper"
+  },
+  "result": {
+    "id": "resourcefulgolems:golem_heart",
+    "count": 1
+  }
+}

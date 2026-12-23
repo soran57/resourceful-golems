@@ -1,0 +1,33 @@
+{
+  "tier": 2,
+  "color": "#B9CDB4",
+  "smelting": {
+    "shards": 3,
+    "result": "#c:ingots/zinc",
+    "count": 1
+  },
+  "sources": [
+    "#c:ores/zinc",
+    "#c:storage_blocks/zinc",
+    "#c:storage_blocks/raw_zinc"
+  ],
+  "traits": [
+    "self_repair"
+  ],
+  "block_change": {
+    "from": "minecraft:stone",
+    "to": "#c:ores/zinc",
+    "rare": false
+  },
+  "forging": [
+    {
+      "parents": [
+        "copper",
+        "stone"
+      ],
+      "catalyst": "#c:ingots/zinc",
+      "chance": 0.4,
+      "conditions": ["day"]
+    }
+  ]
+}

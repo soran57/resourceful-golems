@@ -1,0 +1,32 @@
+{
+  "tier": 2,
+  "color": "#b06bf0",
+  "smelting": {
+    "shards": 1,
+    "result": "minecraft:amethyst_shard",
+    "count": 2
+  },
+  "sources": [
+    "minecraft:amethyst_block",
+    "minecraft:budding_amethyst",
+    "minecraft:amethyst_cluster"
+  ],
+  "traits": [
+    "chime"
+  ],
+  "block_change": {
+    "from": "minecraft:calcite",
+    "to": "minecraft:amethyst_block"
+  },
+  "forging": [
+    {
+      "parents": [
+        "copper",
+        "lapis"
+      ],
+      "catalyst": "minecraft:amethyst_block",
+      "chance": 0.35,
+      "conditions": ["below_zero"]
+    }
+  ]
+}

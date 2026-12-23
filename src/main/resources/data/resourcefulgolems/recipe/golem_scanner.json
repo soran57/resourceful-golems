@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " C ",
+    "CAC",
+    " G "
+  ],
+  "key": {
+    "C": "#c:ingots/copper",
+    "A": "#c:glass_blocks/colorless",
+    "G": "#c:gears/copper"
+  },
+  "result": {
+    "id": "resourcefulgolems:golem_scanner",
+    "count": 1
+  }
+}

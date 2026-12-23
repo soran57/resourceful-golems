@@ -1,0 +1,34 @@
+{
+  "tier": 3,
+  "color": "#f7c641",
+  "smelting": {
+    "shards": 1,
+    "result": "minecraft:glowstone_dust",
+    "count": 3
+  },
+  "sources": [
+    "minecraft:glowstone",
+    "minecraft:shroomlight"
+  ],
+  "traits": [
+    "fireproof",
+    "hot",
+    "glowing"
+  ],
+  "additive": "glowing",
+  "block_change": {
+    "from": "minecraft:netherrack",
+    "to": "minecraft:glowstone"
+  },
+  "forging": [
+    {
+      "parents": [
+        "quartz",
+        "gold"
+      ],
+      "catalyst": "minecraft:glowstone",
+      "chance": 0.3,
+      "conditions": ["nether", "dark"]
+    }
+  ]
+}

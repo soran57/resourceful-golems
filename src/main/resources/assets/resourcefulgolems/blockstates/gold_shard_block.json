@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "resourcefulgolems:block/gold_shard_block"
+    }
+  }
+}

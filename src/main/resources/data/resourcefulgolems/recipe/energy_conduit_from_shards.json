@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "CCC",
+    "RRR",
+    "CCC"
+  ],
+  "key": {
+    "C": "resourcefulgolems:copper_shard",
+    "R": "resourcefulgolems:redstone_shard"
+  },
+  "result": {
+    "id": "resourcefulgolems:energy_conduit",
+    "count": 4
+  }
+}

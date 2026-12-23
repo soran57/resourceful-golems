@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "CYC",
+    "HDH",
+    "CBC"
+  ],
+  "key": {
+    "C": "resourcefulgolems:foundry_casing",
+    "Y": "#c:storage_blocks/gold",
+    "H": "resourcefulgolems:golem_heart",
+    "D": "resourcefulgolems:diamond_golem_depot",
+    "B": "#c:storage_blocks/copper"
+  },
+  "result": {
+    "id": "resourcefulgolems:golem_guild_controller",
+    "count": 1
+  }
+}

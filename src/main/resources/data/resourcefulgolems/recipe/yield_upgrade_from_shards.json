@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "SXS",
+    "GCG",
+    "SXS"
+  ],
+  "key": {
+    "S": "resourcefulgolems:golem_slag",
+    "X": "resourcefulgolems:gold_shard",
+    "G": "#c:gears/copper",
+    "C": "minecraft:piston"
+  },
+  "result": {
+    "id": "resourcefulgolems:yield_upgrade",
+    "count": 1
+  }
+}

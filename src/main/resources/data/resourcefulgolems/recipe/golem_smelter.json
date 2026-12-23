@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "CGC",
+    "RFR",
+    "SSS"
+  ],
+  "key": {
+    "C": "#c:ingots/copper",
+    "G": "#c:gears/copper",
+    "R": "#c:dusts/redstone",
+    "F": "minecraft:furnace",
+    "S": "minecraft:smooth_stone"
+  },
+  "result": {
+    "id": "resourcefulgolems:golem_smelter",
+    "count": 1
+  }
+}

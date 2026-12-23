@@ -1,0 +1,34 @@
+{
+  "tier": 2,
+  "color": "#DDE3E8",
+  "smelting": {
+    "shards": 3,
+    "result": "#c:ingots/aluminum",
+    "count": 1
+  },
+  "sources": [
+    "#c:ores/aluminum",
+    "#c:storage_blocks/aluminum",
+    "#c:storage_blocks/raw_aluminum"
+  ],
+  "traits": [
+    "swift",
+    "conductive"
+  ],
+  "block_change": {
+    "from": "minecraft:stone",
+    "to": "#c:ores/aluminum",
+    "rare": false
+  },
+  "forging": [
+    {
+      "parents": [
+        "iron",
+        "sand"
+      ],
+      "catalyst": "#c:ingots/aluminum",
+      "chance": 0.4,
+      "conditions": ["day"]
+    }
+  ]
+}

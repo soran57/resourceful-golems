@@ -1,0 +1,29 @@
+{
+  "tier": 4,
+  "color": "#b4f052",
+  "smelting": {
+    "shards": 1,
+    "result": "minecraft:experience_bottle",
+    "count": 2
+  },
+  "sources": [
+    "minecraft:enchanting_table",
+    "minecraft:bookshelf",
+    "minecraft:lapis_block"
+  ],
+  "traits": [
+    "lucky",
+    "glowing"
+  ],
+  "forging": [
+    {
+      "parents": [
+        "lapis",
+        "emerald"
+      ],
+      "catalyst": "minecraft:experience_bottle",
+      "chance": 0.2,
+      "conditions": ["near:minecraft:enchanting_table", "near:minecraft:bookshelf", "full_moon"]
+    }
+  ]
+}

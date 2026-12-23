@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "resourcefulgolems:breeze_shard_block"
+  ],
+  "result": {
+    "id": "resourcefulgolems:breeze_shard",
+    "count": 9
+  }
+}

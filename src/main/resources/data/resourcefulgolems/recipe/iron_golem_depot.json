@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "IGI",
+    "IDI",
+    "III"
+  ],
+  "key": {
+    "I": "#c:ingots/iron",
+    "G": "#c:gears/copper",
+    "D": "resourcefulgolems:golem_depot"
+  },
+  "result": {
+    "id": "resourcefulgolems:iron_golem_depot",
+    "count": 1
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "tier": 1,
+  "color": "#9f7040",
+  "smelting": {
+    "shards": 1,
+    "result": "minecraft:oak_log",
+    "count": 4
+  },
+  "sources": [
+    "#minecraft:logs"
+  ],
+  "traits": [
+    "self_repair"
+  ],
+  "block_change": {
+    "from": "minecraft:dirt",
+    "to": "minecraft:moss_block"
+  },
+  "obtain": {"wild": "#minecraft:is_forest", "ruins": true}
+}

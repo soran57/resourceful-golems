@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "SS",
+    "SS"
+  ],
+  "key": {
+    "S": "resourcefulgolems:golem_slag"
+  },
+  "result": {
+    "id": "resourcefulgolems:slag_bricks",
+    "count": 4
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "tier": 4,
+  "color": "#B9BFD0",
+  "smelting": {
+    "shards": 4,
+    "result": "#c:ingots/titanium",
+    "count": 1
+  },
+  "sources": [
+    "#c:ores/titanium",
+    "#c:storage_blocks/titanium",
+    "#c:storage_blocks/raw_titanium"
+  ],
+  "traits": [
+    "sturdy",
+    "swift"
+  ],
+  "block_change": {
+    "from": "minecraft:deepslate",
+    "to": "#c:ores/titanium",
+    "rare": true
+  },
+  "forging": [
+    {
+      "parents": [
+        "diamond",
+        "iron"
+      ],
+      "catalyst": "#c:ingots/titanium",
+      "chance": 0.15,
+      "conditions": ["high_up", "thunder", "near:#minecraft:lightning_rods"]
+    }
+  ]
+}

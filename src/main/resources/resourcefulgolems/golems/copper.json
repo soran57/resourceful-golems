@@ -1,0 +1,30 @@
+{
+  "tier": 1,
+  "color": "#d77649",
+  "smelting": {
+    "shards": 2,
+    "result": "minecraft:copper_ingot",
+    "count": 1
+  },
+  "sources": [
+    "minecraft:copper_block",
+    "minecraft:raw_copper_block",
+    "#minecraft:copper_ores",
+    "minecraft:exposed_copper",
+    "minecraft:weathered_copper",
+    "minecraft:oxidized_copper",
+    "minecraft:waxed_copper_block",
+    "minecraft:waxed_exposed_copper",
+    "minecraft:waxed_weathered_copper",
+    "minecraft:waxed_oxidized_copper"
+  ],
+  "traits": [
+    "conductive"
+  ],
+  "additive": "conductive",
+  "block_change": {
+    "from": "minecraft:stone",
+    "to": "minecraft:copper_ore"
+  },
+  "obtain": {"soak": "minecraft:copper_block", "ruins": true}
+}

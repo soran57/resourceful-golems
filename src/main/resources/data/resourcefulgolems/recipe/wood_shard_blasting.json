@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:blasting",
+  "category": "misc",
+  "experience": 0.1,
+  "cookingtime": 100,
+  "ingredient": "resourcefulgolems:wood_shard",
+  "result": {
+    "id": "minecraft:oak_log",
+    "count": 4
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "###",
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": "resourcefulgolems:stone_shard"
+  },
+  "result": {
+    "id": "resourcefulgolems:stone_shard_block",
+    "count": 1
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "resourcefulgolems:glowstone_shard_block"
+  ],
+  "result": {
+    "id": "resourcefulgolems:glowstone_shard",
+    "count": 9
+  }
+}

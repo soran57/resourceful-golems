@@ -1,0 +1,20 @@
+{
+  "tier": 1,
+  "color": "#9fa9c2",
+  "smelting": {
+    "shards": 1,
+    "result": "minecraft:clay_ball",
+    "count": 4
+  },
+  "sources": [
+    "minecraft:clay"
+  ],
+  "traits": [
+    "self_repair"
+  ],
+  "block_change": {
+    "from": "minecraft:dirt",
+    "to": "minecraft:clay"
+  },
+  "obtain": {"soak": "minecraft:clay", "ruins": true}
+}

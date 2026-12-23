@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:blasting",
+  "category": "misc",
+  "experience": 0.1,
+  "cookingtime": 100,
+  "ingredient": "resourcefulgolems:gold_shard",
+  "result": {
+    "id": "minecraft:gold_nugget",
+    "count": 3
+  }
+}

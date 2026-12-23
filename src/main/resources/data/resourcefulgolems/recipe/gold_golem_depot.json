@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "YGY",
+    "YDY",
+    "YYY"
+  ],
+  "key": {
+    "Y": "#c:ingots/gold",
+    "G": "#c:gears/copper",
+    "D": "resourcefulgolems:iron_golem_depot"
+  },
+  "result": {
+    "id": "resourcefulgolems:gold_golem_depot",
+    "count": 1
+  }
+}

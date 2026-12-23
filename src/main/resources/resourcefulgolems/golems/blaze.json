@@ -1,0 +1,36 @@
+{
+  "tier": 3,
+  "color": "#fc9315",
+  "smelting": {
+    "shards": 1,
+    "result": "minecraft:blaze_rod",
+    "count": 1
+  },
+  "sources": [
+    "minecraft:magma_block",
+    "minecraft:nether_bricks",
+    "fluid:minecraft:lava"
+  ],
+  "traits": [
+    "fireproof",
+    "hot",
+    "glowing"
+  ],
+  "additive": "fireproof",
+  "block_change": {
+    "from": "minecraft:cobblestone",
+    "to": "minecraft:magma_block"
+  },
+  "forging": [
+    {"parents": ["gunpowder", "glowstone"], "catalyst": "minecraft:blaze_powder", "chance": 0.25, "conditions": ["nether", "near:minecraft:magma_block"]},
+    {
+      "parents": [
+        "glowstone",
+        "coal"
+      ],
+      "catalyst": "minecraft:blaze_powder",
+      "chance": 0.25,
+      "conditions": ["nether", "near:minecraft:lava"]
+    }
+  ]
+}

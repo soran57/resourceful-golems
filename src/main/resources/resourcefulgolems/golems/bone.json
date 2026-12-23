@@ -1,0 +1,31 @@
+{
+  "tier": 2,
+  "color": "#d7d3c1",
+  "smelting": {
+    "shards": 1,
+    "result": "minecraft:bone",
+    "count": 3
+  },
+  "sources": [
+    "minecraft:bone_block"
+  ],
+  "traits": [],
+  "immune_to": [
+    "poison"
+  ],
+  "block_change": {
+    "from": "minecraft:sand",
+    "to": "minecraft:soul_sand"
+  },
+  "forging": [
+    {
+      "parents": [
+        "clay",
+        "stone"
+      ],
+      "catalyst": "minecraft:bone_block",
+      "chance": 0.45,
+      "conditions": ["night"]
+    }
+  ]
+}

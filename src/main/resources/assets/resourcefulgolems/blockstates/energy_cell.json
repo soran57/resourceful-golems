@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "charge=0": {
+      "model": "resourcefulgolems:block/energy_cell_0"
+    },
+    "charge=1": {
+      "model": "resourcefulgolems:block/energy_cell_1"
+    },
+    "charge=2": {
+      "model": "resourcefulgolems:block/energy_cell_2"
+    },
+    "charge=3": {
+      "model": "resourcefulgolems:block/energy_cell_3"
+    },
+    "charge=4": {
+      "model": "resourcefulgolems:block/energy_cell_4"
+    }
+  }
+}

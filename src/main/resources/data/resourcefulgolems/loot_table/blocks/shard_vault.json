@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "modifier": {
+            "type": "minecraft:copy_components",
+            "include": [
+              "minecraft:custom_name",
+              "resourcefulgolems:vault_contents"
+            ],
+            "source": "block_entity"
+          },
+          "name": "resourcefulgolems:shard_vault"
+        }
+      ],
+      "rolls": 1
+    }
+  ],
+  "random_sequence": "resourcefulgolems:blocks/shard_vault"
+}

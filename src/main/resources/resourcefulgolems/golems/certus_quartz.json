@@ -1,0 +1,32 @@
+{
+  "tier": 3,
+  "color": "#B8DCF5",
+  "smelting": {
+    "shards": 3,
+    "result": "#c:gems/certus_quartz",
+    "count": 1
+  },
+  "sources": [
+    "#c:ores/certus_quartz",
+    "#c:storage_blocks/certus_quartz"
+  ],
+  "traits": [
+    "conductive"
+  ],
+  "block_change": {
+    "from": "minecraft:deepslate",
+    "to": "#c:ores/certus_quartz",
+    "rare": false
+  },
+  "forging": [
+    {
+      "parents": [
+        "quartz",
+        "redstone"
+      ],
+      "catalyst": "#c:gems/certus_quartz",
+      "chance": 0.3,
+      "conditions": ["below_zero", "dark"]
+    }
+  ]
+}

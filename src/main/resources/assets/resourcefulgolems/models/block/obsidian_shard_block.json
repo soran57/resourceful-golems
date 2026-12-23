@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "resourcefulgolems:block/obsidian_shard_block"
+  }
+}

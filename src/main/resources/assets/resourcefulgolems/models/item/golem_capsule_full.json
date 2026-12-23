@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "resourcefulgolems:item/golem_capsule_full",
+    "layer1": "resourcefulgolems:item/golem_capsule_full_golem",
+    "layer2": "resourcefulgolems:item/golem_capsule_full_basket"
+  }
+}

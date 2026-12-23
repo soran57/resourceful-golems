@@ -1,0 +1,13 @@
+{
+  "key": {"P": "minecraft:polished_deepslate", "D": "minecraft:deepslate_bricks", "T": "minecraft:tuff_bricks", "S": "resourcefulgolems:slag_bricks", "C": "resourcefulgolems:foundry_casing", "L": "minecraft:lava", "@": "resourcefulgolems:foundry_controller"},
+  "center": [2, 1, 2],
+  "smoke": [2.5, 6.7, 2.5],
+  "layers": [
+    ["PPPPP", "PSSSP", "PSSSP", "PSSSP", "PPPPP"],
+    ["DSSSD", "SLLLS", "SLLLS", "SLLLS", "DS@SD"],
+    ["DSSSD", "SCCCS", "SCCCS", "SCCCS", "DSSSD"],
+    [".....", ".CCC.", ".CCC.", ".CCC.", "....."],
+    [".....", ".....", "..T..", ".....", "....."],
+    [".....", ".....", "..T..", ".....", "....."]
+  ]
+}

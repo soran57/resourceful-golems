@@ -1,0 +1,35 @@
+{
+  "tier": 4,
+  "color": "#309d8f",
+  "smelting": {
+    "shards": 1,
+    "result": "minecraft:ender_pearl",
+    "count": 1
+  },
+  "sources": [
+    "minecraft:end_stone",
+    "minecraft:purpur_block",
+    "minecraft:end_stone_bricks"
+  ],
+  "traits": [
+    "blink",
+    "glowing"
+  ],
+  "additive": "blink",
+  "block_change": {
+    "from": "minecraft:stone",
+    "to": "minecraft:end_stone"
+  },
+  "forging": [
+    {
+      "parents": [
+        "obsidian",
+        "amethyst"
+      ],
+      "catalyst": "minecraft:ender_eye",
+      "chance": 0.18,
+      "conditions": ["end", "near:minecraft:end_rod", "entity:minecraft:enderman"]
+    }
+  ],
+  "obtain": {"trophy": "minecraft:ender_dragon"}
+}

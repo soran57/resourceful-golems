@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "SXS",
+    "GCG",
+    "SXS"
+  ],
+  "key": {
+    "S": "resourcefulgolems:golem_slag",
+    "X": "#c:ingots/iron",
+    "G": "#c:gears/copper",
+    "C": "minecraft:chest"
+  },
+  "result": {
+    "id": "resourcefulgolems:capacity_upgrade",
+    "count": 1
+  }
+}
